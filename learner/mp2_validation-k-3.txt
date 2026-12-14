@@ -1,0 +1,86 @@
+
+  Validating 2 questions from predefined_questions.jsonl…
+
+  ✓ q1_red_headed_league_assistant
+      Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 2/5
+      Latency: 2078.1ms
+
+  ✓ q2_speckled_band_murder_weapon
+      Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 4/6
+      Latency: 4037.6ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+  ✓ q3_scandal_in_bohemia_client
+      Q: Who was the masked visitor who came to 221B Baker Street in A Scandal in Bohemia, and what alias did he initially use?
+      Cited: 01_red_headed_league.txt, 05_scandal_in_bohemia.txt
+      Expected: 05_scandal_in_bohemia.txt
+      Facts matched: 3/3
+      Latency: 2266.2ms
+
+  ✓ q4_engineers_thumb_fee_and_cover
+      Q: How much money did Colonel Lysander Stark offer Victor Hatherley for a single evening's work, and what substance did he claim the hydraulic press compressed?
+      Cited: 04_engineers_thumb.txt
+      Expected: 04_engineers_thumb.txt
+      Facts matched: 3/3
+      Latency: 1856.0ms
+
+  ✓ q5_blue_carbuncle_goose_chain
+      Q: Trace the complete path of the goose containing the Blue Carbuncle from the person who hid the gem inside it to the person who brought the bird to Sherlock Holmes.
+      Cited: 03_blue_carbuncle.txt
+      Expected: 03_blue_carbuncle.txt
+      Facts matched: 3/6
+      Latency: 3632.2ms
+
+  Source-match: 3/3
+
+  Validating 2 questions from predefined_questions.jsonl…
+
+  ✓ q1_red_headed_league_assistant
+      Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 2/5
+      Latency: 1878.1ms
+
+  ✓ q2_speckled_band_murder_weapon
+      Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 4/6
+      Latency: 3643.4ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+  ✓ q3_scandal_in_bohemia_client
+      Q: Who was the masked visitor who came to 221B Baker Street in A Scandal in Bohemia, and what alias did he initially use?
+      Cited: 01_red_headed_league.txt, 05_scandal_in_bohemia.txt
+      Expected: 05_scandal_in_bohemia.txt
+      Facts matched: 3/3
+      Latency: 2178.7ms
+
+  ✓ q4_engineers_thumb_fee_and_cover
+      Q: How much money did Colonel Lysander Stark offer Victor Hatherley for a single evening's work, and what substance did he claim the hydraulic press compressed?
+      Cited: 04_engineers_thumb.txt
+      Expected: 04_engineers_thumb.txt
+      Facts matched: 3/3
+      Latency: 2204.9ms
+
+  ✓ q5_blue_carbuncle_goose_chain
+      Q: Trace the complete path of the goose containing the Blue Carbuncle from the person who hid the gem inside it to the person who brought the bird to Sherlock Holmes.
+      Cited: 03_blue_carbuncle.txt
+      Expected: 03_blue_carbuncle.txt
+      Facts matched: 2/6
+      Latency: 2704.9ms
+
+  Source-match: 3/3

@@ -51,6 +51,7 @@ EMBEDDING_DIM     = 1536
 CHAT_MODEL        = "gpt-4o-mini"
 TARGET_CHUNK_SIZE = 500   # characters
 CHUNK_OVERLAP     = 80    # characters
+K_VALUE           = 5 #Top K chunks
 
 openai_client = OpenAI()
 qdrant = QdrantClient(
@@ -320,7 +321,7 @@ def _get_bm25_index() -> tuple[BM25Okapi, list[dict[str, Any]], dict[str, dict[s
     return _bm25_state
 
 
-def retrieve(query: str, k: int = 3) -> list[dict[str, Any]]:
+def retrieve(query: str, k: int = K_VALUE) -> list[dict[str, Any]]:
     """Retrieve top-k chunks for a query.
 
     TODO:
@@ -332,7 +333,8 @@ def retrieve(query: str, k: int = 3) -> list[dict[str, Any]]:
     """Retrieve top-k chunks for a query using BM25 + Dense fused by RRF."""
     bm25, all_chunks, chunks_by_id = _get_bm25_index()
     rrf_k = 60
-    fetch_k = k * 3  # Over-fetch candidates so RRF has overlap to fuse
+    #fetch_k = k * 3  # Over-fetch candidates so RRF has overlap to fuse
+    fetch_k = k  
 
     # 1. Dense top-K (mapped to string Qdrant IDs)
     query_vec = embed_texts([query])[0]
@@ -396,7 +398,7 @@ excerpts don't contain the answer, say so plainly. Cite the source (story title
 + section) in your answer."""
 
 
-def answer(question: str, k: int = 3) -> dict[str, Any]:
+def answer(question: str, k: int = K_VALUE) -> dict[str, Any]:
     """End-to-end: retrieve, format context, call LLM, return result.
 
     TODO:
@@ -448,7 +450,7 @@ def validate_against(jsonl_path: Path) -> None:
 
     hits = 0
     for q in questions:
-        result = answer(q["question"], k=3)
+        result = answer(q["question"], k=K_VALUE)
         cited_sources = {cit["source"] for cit in result["citations"]}
         source_hit = q["expected_source"] in cited_sources
 
